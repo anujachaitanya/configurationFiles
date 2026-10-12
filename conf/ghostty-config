@@ -50,3 +50,8 @@ shell-integration-features = true
 macos-option-as-alt = true
 macos-titlebar-style = transparent
 macos-icon = xray
+
+# working dir
+window-inherit-working-directory = false
+working-directory = home
+
